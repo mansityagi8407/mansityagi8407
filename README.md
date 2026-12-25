@@ -18,14 +18,13 @@ Strong fundamentals in programming, networking and security
 
 ## What I Do
 
-I am a B.Tech Computer Science & Engineering student with a strong base in **C and C++** and hands-on experience in **Python**. I am now building depth in **computer networking, packet analysis with Wireshark and cybersecurity**, while preparing for **GATE 2027**.
+I am a B.Tech Computer Science & Engineering student with a strong base in **C and C++** and hands-on experience in **Python**. I am now building depth in **computer networking, packet analysis with Wireshark and cybersecurity**.
 
 I document my learning through structured notes, practice problems and projects, and publish them here on GitHub.
 
 | | |
 |---|---|
 | 🎓 **Education** | B.Tech in Computer Science & Engineering |
-| 🎯 **Target** | GATE 2027 |
 | 🔍 **Interests** | Software Engineering, Computer Networks, Cybersecurity |
 
 ---
@@ -34,7 +33,6 @@ I document my learning through structured notes, practice problems and projects,
 
 <table>
   <tr>
-    <td align="center" width="20%"><b>🎓 GATE 2027</b><br><sub>Intensive preparation</sub></td>
     <td align="center" width="20%"><b>🐍 Python</b><br><sub>Scripting and projects</sub></td>
     <td align="center" width="20%"><b>🧩 Advanced DSA</b><br><sub>Problem solving in C++ and C</sub></td>
     <td align="center" width="20%"><b>🌐 Networking</b><br><sub>Fundamentals, notes and quizzes</sub></td>
@@ -93,7 +91,6 @@ Data Structures & Algorithms · Operating Systems · Computer Architecture · Di
 - [x] Git and GitHub workflow
 - [ ] Computer networking and Wireshark *(in progress)*
 - [ ] Cybersecurity fundamentals
-- [ ] GATE 2027
 
 ---
 
